@@ -1,0 +1,133 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    background-color:teal;
+    display:flex;
+    flex-direction:column;
+    min-height:100vh;
+}
+.header{
+    display:flex;
+    padding:20px;
+    text-align: center;
+    background-color:tan;
+    justify-content: space-between;
+    height:25px;
+    width:auto;
+}
+nav a{
+    color:black;
+    text-align: center;
+    text-decoration: none;
+    padding: 60px;
+    font-size: 20px;
+    transition: 0.2s;
+    
+}
+nav a:hover{
+    color:teal;
+}
+
+.game{
+    position:absolute;
+    display:block;
+    box-sizing:border-box;
+    width:600px;
+    height:400px;
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+    background-color: blanchedalmond;
+    text-align: center;
+    padding: 40px;
+    margin:40px;
+    margin-top:100px;
+}
+input{
+    width:300px;
+    height:20px;
+    padding: 5px;
+}
+.out{
+    text-align: center;
+}
+p{
+    font-size: 40px;
+}
+#score{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    padding:15px;
+    font-size: 30px;
+    font-style:oblique;
+}
+#hint{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    padding:15px;
+    font-size: 30px;
+    font-style:oblique;
+}
+#playagain{
+    display:none;
+}
+.rules{
+    display:block;
+    margin-left:660px;
+    margin-top:100px;
+    position:absolute;
+    padding:40px;
+    font-size: 15px;
+}
+
+.rules p{
+    font-size:20px;
+}
+.contacts{
+    display:block;
+    background-color:tan;
+    margin-top: 80px;
+    font-size: 20px;
+    padding:15px;
+    text-align: center;
+}
+.contacts p{
+    font-size:15px;
+}
+.games{
+    margin-top:480px;
+    background-color: tan;
+    text-align: center;
+    font-size: 20px;
+}
+.showcase{
+    display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    flex-basis:20%;
+    justify-content:space-around;
+    padding:40px;
+}
+.g1 img{
+    border-color: black;
+    border-width:2px;
+    border-style: solid;
+    padding:5px;
+}
+.g1 a{
+    padding:60px;
+    font-size: 20px;
+    text-decoration: none;
+    color: aquamarine;
+}
+.g1 a:hover{
+    color:bisque;
+}
+.g1 p{
+    font-size: 20px;
+    color: black;
+}

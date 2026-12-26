@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>🏐 Guess The Number</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Guess The Number</h1>
+        <nav>
+            <a href="#">HOME</a>
+            <a href="#rule">RULES</a>
+            <a href="#games">GAMES</a>
+            <a href="#cont">CONTACTS</a>
+        </nav>
+    </div>
+
+    <div class="game">
+        <input id="guess" type="number" placeholder="Enter Your Guess"><br>
+        <button onclick="check()">submit</button>
+        <button onclick="clue()">hint🐌</button>
+        <div class="out">
+        <p id="score">Best Of Luck <img src="media/luckduck.jpeg" width="100" height="100" alt="Good Luck"> </p>
+        </div>
+        <div>
+        <p id="hint">HINT</p>
+        </div>
+        <div id="playagain">
+            <button onclick="resetgame()">Play Again</button>
+        </div>
+    </div>
+
+    <div class="rules" id="rule">
+        <h2>How to Play</h2>
+        <p>1. Enter a number between 1 and 10.</p>
+        <p>2. Click "submit" to check your guess.</p>
+        <p>3. Use the "hint" button if you need help.</p>
+        <p>4. You have 3 chances to guess the correct number.</p>
+    </div>
+    
+    <div class="games" id="games">
+        <h2>GAMES</h2>
+    </div>
+    <div class="showcase">
+    <div class="g1">
+        <img src="media/calculator.jpeg" width="320" height="380" alt="Calculator game"><br>
+        <a href="C:\Users\Dell 7490\Desktop\B.COM 25-28\Documents\HTML_CSS_LEARN\mini_game_station\minicalc\index.html">MINI CALCULATOR 🧮</a>
+    </div>
+    <div class="g1">   
+        <img src="media/guessgame.jpeg" width="320" height="380" alt="Calculator game"><br>
+        <a href="C:\Users\Dell 7490\Desktop\B.COM 25-28\Documents\HTML_CSS_LEARN\mini_game_station\guess_game\index.html">Guess Game 🐌</a>
+    </div>
+    <div class="g1">
+        <img src="media/rockpaperscissors.jpeg" width="320" height="380" alt="Calculator game"><br>
+        <a href="C:\Users\Dell 7490\Desktop\B.COM 25-28\Documents\HTML_CSS_LEARN\mini_game_station\rock_paper_scissors\index.html">🪨Rock 🗞️Papper ✂️Scissors</a>
+    </div>
+    </div>
+
+
+    <div class="contacts" id="cont">
+        <h2>Contact Us</h2>
+        <p>PH: 123-456-7890</p>
+        <p>Mail: example@email.com</p>
+    </div>
+
+</body>
+</html>

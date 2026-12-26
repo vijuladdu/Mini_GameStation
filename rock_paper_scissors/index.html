@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>🪨ROCK 🗞️PAPPER ✂️SCISSORS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="header">
+        <h1>ROCK PAPPER SCISSORS</h1>
+        <a href="#">HOME</a>
+        <a href="#rules">RULES</a>
+        <a href="#games">GAMES</a>
+        <a href="#contact">CONTACT</a>
+    </div>
+    <div class="game">
+        <button id="rock" onclick="play('rock')">
+            <img src="media/rock.jpeg" width="120px" height="120px">
+        </button>
+        <button id="paper" onclick="play('paper')">
+            <img src="media/paper.jpeg" width="120px" height="120px">
+        </button>
+        <button id="scissor" onclick="play('scissors')">
+            <img src="media/Scissor.jpeg" width="120px" height="120px">
+        </button>
+    </div>
+    <div class="score">
+        <table>
+            <tr>
+                <td class="look1" colspan="2"><p id="vs">User VS System</p></td>
+            </tr>
+           <tr>
+            <td class="look2"><p>User Score</p><p id="user"></p></td>
+            <td class="look2"><p>System Score</p><p id="system"></p></td>
+           </tr>
+        </table> 
+    </div>
+
+<div class="fun">
+    <p id="fun"><img src="media/lucky_start.jpeg" width="420px" height="420px"></p>
+</div>
+
+    <div class="rules" id="rules">
+        <h2>RULES</h2>
+        <p>Rule:1 - The game is played between two players: You and the Computer.</p>
+        <p>Rule:2 - Both players must choose one of the three options: Rock, Paper or Scissors.</p>
+        <p>Rule:3 - Rock beats Scissors.</p>
+        <p>Rule:4 - Scissors beats Paper.</p>
+        <p>Rules:5 - Paper beats Rock.</p>
+        <p>Rules:6 - If both players choose the same option, the round is a draw.</p>
+        <p>Rules:7 - The winner of each round gets 1 point.</p>
+        <p>Rules:8 - The game continues until you decide to stop or restart.</p>
+        <p>Rules:9 - The player with the highest score wins.</p>
+    </div>
+    <div class="games" id="games">
+        <h2>GAMES</h2>
+    </div>
+    <div class="showcase">
+    <div class="g1">
+        <img src="media/calculator.jpeg" width="320" height="380" alt="Calculator game"><br>
+        <a href="C:\Users\Dell 7490\Desktop\B.COM 25-28\Documents\HTML_CSS_LEARN\mini_game_station\minicalc\index.html">MINI CALCULATOR 🧮</a>
+    </div>
+    <div class="g1">   
+        <img src="media/guessgame.jpeg" width="320" height="380" alt="Calculator game"><br>
+        <a href="C:\Users\Dell 7490\Desktop\B.COM 25-28\Documents\HTML_CSS_LEARN\mini_game_station\guess_game\index.html">Guess Game 🐌</a>
+    </div>
+    <div class="g1">
+        <img src="media/rockpaperscissors.jpeg" width="320" height="380" alt="Calculator game"><br>
+        <a href="C:\Users\Dell 7490\Desktop\B.COM 25-28\Documents\HTML_CSS_LEARN\mini_game_station\rock_paper_scissors\index.html">🪨Rock 🗞️Papper ✂️Scissors</a>
+    </div>
+    </div>
+
+<div class="contact" id="contact">
+    <h2>CONTACT US</h2>
+    <p>PH: 123-456-7890</p>
+    <p>Mail: example@email.com</p>
+</div>
+<script src="java.js"></script>
+</body>
+</html>
